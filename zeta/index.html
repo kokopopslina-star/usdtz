@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Zeta (ZETA) - BEP-20 on BNB Smart Chain</title>
+<meta name="description" content="Zeta (ZETA) is a fixed-supply BEP-20 token on BNB Smart Chain with no owner, no mint function, no tax, no blacklist and no pause." />
+<link rel="icon" type="image/svg+xml" href="logo-32.svg" />
+<style>
+  :root { --bg:#070a14; --panel:#10172b; --text:#eef2ff; --muted:#9aa8c7; --accent:#5b4bff; --cyan:#00c2ff; --ok:#39d98a; }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; color:var(--text); font-family:Inter,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif; background:radial-gradient(900px 500px at 8% -10%,rgba(124,77,255,.35),transparent 62%),radial-gradient(900px 500px at 100% 0%,rgba(0,194,255,.18),transparent 60%),var(--bg); padding:28px 16px 56px; }
+  .wrap { max-width:900px; margin:0 auto; }
+  header { display:flex; align-items:center; gap:16px; margin-bottom:28px; flex-wrap:wrap; }
+  header img { width:64px; height:64px; border-radius:16px; box-shadow:0 10px 30px rgba(91,75,255,.35); }
+  h1 { margin:0; font-size:26px; letter-spacing:.2px; }
+  header p { margin:4px 0 0; color:var(--muted); font-size:13px; }
+  .pill { margin-left:auto; border:1px solid rgba(57,217,138,.35); color:var(--ok); background:rgba(57,217,138,.08); padding:7px 12px; border-radius:999px; font-size:12px; font-weight:600; }
+  .card { background:linear-gradient(180deg,rgba(16,23,43,.92),rgba(12,17,32,.92)); border:1px solid rgba(124,152,255,.18); border-radius:18px; padding:22px; margin-bottom:16px; box-shadow:0 18px 50px rgba(0,0,0,.25); }
+  h2 { margin:0 0 14px; font-size:16px; color:#cbd5ff; }
+  .row { display:flex; justify-content:space-between; gap:18px; padding:11px 0; border-bottom:1px solid rgba(124,152,255,.1); font-size:14px; }
+  .row:last-child { border-bottom:0; }
+  .row span:first-child { color:var(--muted); }
+  code { color:#dbe4ff; word-break:break-all; font-size:13px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+  .feature { border:1px solid rgba(124,152,255,.14); border-radius:14px; padding:14px; background:rgba(255,255,255,.02); }
+  .feature strong { display:block; margin-bottom:5px; }
+  .feature span { color:var(--muted); font-size:13px; line-height:1.5; }
+  a { color:#8ea2ff; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .links { display:flex; gap:10px; flex-wrap:wrap; margin-top:16px; }
+  .btn { display:inline-block; padding:10px 14px; border-radius:12px; border:1px solid rgba(124,152,255,.28); background:rgba(91,75,255,.14); color:#e8ecff; font-size:13px; }
+  footer { color:var(--muted); font-size:12px; text-align:center; margin-top:24px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="logo.svg" alt="Zeta logo" />
+    <div>
+      <h1>Zeta <span style="color:var(--muted);font-weight:500">(ZETA)</span></h1>
+      <p>Fixed-supply BEP-20 token on BNB Smart Chain</p>
+    </div>
+    <div class="pill">No mint · No owner</div>
+  </header>
+
+  <div class="card">
+    <h2>Token details</h2>
+    <div class="row"><span>Contract</span><code>0x816c2bA763d54E679BCF81fE36E8e4Bd3B62ad7f</code></div>
+    <div class="row"><span>Network</span><span>BNB Smart Chain (BEP-20)</span></div>
+    <div class="row"><span>Symbol / decimals</span><span>ZETA / 18</span></div>
+    <div class="row"><span>Total supply</span><span>2,000,000,000 ZETA</span></div>
+    <div class="row"><span>PancakeSwap pair</span><code>0x31df6A7b75f1300c8F274e0948685310941f42B1</code></div>
+    <div class="row"><span>Pool price</span><span>≈ $0.021 per ZETA</span></div>
+  </div>
+
+  <div class="card">
+    <h2>Design principles</h2>
+    <div class="grid">
+      <div class="feature"><strong>Fixed supply</strong><span>2 billion ZETA minted once at deployment. No mint function exists.</span></div>
+      <div class="feature"><strong>No owner</strong><span>There is no owner role and no owner-only controls.</span></div>
+      <div class="feature"><strong>No tax</strong><span>Transfers are not taxed or redirected.</span></div>
+      <div class="feature"><strong>No blacklist or pause</strong><span>No account can be blocked and transfers cannot be paused.</span></div>
+      <div class="feature"><strong>No proxy</strong><span>The contract is a standard, non-upgradeable ERC-20/BEP-20.</span></div>
+      <div class="feature"><strong>Open source</strong><span>Built with OpenZeppelin Contracts 5.0.2.</span></div>
+    </div>
+    <div class="links">
+      <a class="btn" href="https://bscscan.com/token/0x816c2bA763d54E679BCF81fE36E8e4Bd3B62ad7f">View on BscScan</a>
+      <a class="btn" href="https://pancake.xyz/info/v2/pairs/0x31df6A7b75f1300c8F274e0948685310941f42B1">View PancakeSwap pair</a>
+    </div>
+  </div>
+
+  <footer>Zeta is an independent community token. Always do your own research.</footer>
+</div>
+</body>
+</html>
